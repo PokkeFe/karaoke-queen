@@ -1,0 +1,28 @@
+{
+  "name": "karaoke-queen",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/PokkeFe/karaoke-queen#readme",
+  "bugs": {
+    "url": "https://github.com/PokkeFe/karaoke-queen/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PokkeFe/karaoke-queen.git"
+  },
+  "license": "ISC",
+  "author": "Harper",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "fetch-songs": "node fetch-songs.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.0"
+  },
+  "dependencies": {
+    "nightmare": "^3.0.2",
+    "node-html-parser": "^7.1.0"
+  }
+}
